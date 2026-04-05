@@ -45,14 +45,14 @@ I am a dedicated and detail-oriented Virtual Assistant with a background in cust
 ## 💰 Pricing
 
 - Basic: $3/hr
-- Stadard: $5/hr
+- Standard: $5/hr
 
 ---
 
 ## 📞 Contact Me
 
 📧 Email: chaiannmen7@gmail.com  
-📱 WhatsApp: +63 9356148617  
+📱 WhatsApp/Telegram/Contact Number: +63 9356148617  
 
 ---
 
