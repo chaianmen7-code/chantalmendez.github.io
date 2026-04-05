@@ -1,7 +1,7 @@
 # 🌐 Chantal Mendez | Virtual Assistant Portfolio
 
 Welcome to my personal portfolio website!  
-This site is designed to showcase my skills, services, and experience as a Virtual Assistant.
+This site is designed to showcase my skills, services, and experience as a rising Virtual Assistant.
 
 🔗 **Live Website:**  
 https://chantalmendez.github.io
@@ -44,16 +44,15 @@ I am a dedicated and detail-oriented Virtual Assistant with a background in cust
 
 ## 💰 Pricing
 
-- Basic: $5/hr  
-- Standard: $8/hr  
-- Premium: $12/hr  
+- Basic: $3/hr
+- Stadard: $5/hr
 
 ---
 
 ## 📞 Contact Me
 
-📧 Email: your@email.com  
-📱 WhatsApp: +63 XXX XXX XXXX  
+📧 Email: chaiannmen7@gmail.com  
+📱 WhatsApp: +63 9356148617  
 
 ---
 
